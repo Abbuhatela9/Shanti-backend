@@ -1,4 +1,4 @@
-import { Restaurant } from "../models/restaurant.models.js";
+import { Restaurant } from "../Models/restaurant.models.js";
 
 // 🔥 Utility: Check restaurant open status
 const isRestaurantOpen = (restaurant) => {
